@@ -3,37 +3,183 @@
 @inject HttpClient Http
 @inject IJSRuntime JS
 
-<PageTitle>Atlas Map</PageTitle>
+<PageTitle>Human Evolution Atlas — Interactive Map</PageTitle>
 
-<div class="container-fluid py-3">
-    <h2 class="mb-3 fw-bold text-primary">Interactive Map of Human Evolution</h2>
+<div class="container-fluid px-4 py-3" style="max-width: 1440px;">
+    
+    <div class="rounded-4 p-3 p-md-4 mb-3 shadow-sm"
+         style="background: var(--atlas-surface); border: 1px solid var(--atlas-border);">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+            <div>
+                <div class="text-uppercase fw-semibold" style="font-size: 11px; letter-spacing: 0.08em; color: var(--atlas-muted);">
+                    Chronological Timeline
+                </div>
+                <h4 class="atlas-serif fw-bold mb-0" style="color: var(--atlas-ink);">
+                    @GetEpochTitle()
+                </h4>
+            </div>
 
-    @if (sites == null)
-    {
-        <div class="spinner-border text-primary" role="status"></div>
-        <span class="ms-2">Loading map data...</span>
-    }
-    else
-    {
-        <div id="map" class="shadow rounded-4 border border-2" style="height: 75vh; width: 100%;"></div>
-    }
+            <span class="px-3 py-2 rounded-pill fw-semibold"
+                  style="background: var(--atlas-accent-soft); color: var(--atlas-accent); font-size: 14px;">
+                @FormatAgeLabel(CurrentMa)
+            </span>
+        </div>
+
+        <div class="position-relative px-1">
+            <input type="range"
+                   class="timeline-slider w-100"
+                   min="0"
+                   max="700"
+                   step="1"
+                   value="@SliderValue"
+                   @oninput="OnSliderInput" />
+
+            <div class="d-flex justify-content-between mt-2">
+                @for (int i = 0; i < Milestones.Length; i++)
+                {
+                    var index = i;
+                    var isActive = Math.Abs(SliderValue - index * 100) < 35;
+                    <div class="text-center timeline-tick @(isActive ? "active-tick" : "")"
+                         @onclick="() => JumpToMilestone(index)">
+                        <div class="fw-semibold" style="font-size: 12px;">@Milestones[index].ShortLabel</div>
+                        <div style="font-size: 10px; opacity: 0.7;">years ago</div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="rounded-4 overflow-hidden shadow-sm" style="border: 1px solid var(--atlas-border);">
+        <div id="map" style="height: 640px; width: 100%;"></div>
+    </div>
 </div>
 
-@code {
-    private List<Site>? sites;
-    private bool mapRendered = false;
+<style>
+    .timeline-slider {
+        -webkit-appearance: none;
+        appearance: none;
+        height: 8px;
+        background: #e6e1d6;
+        border-radius: 999px;
+        outline: none;
+        cursor: pointer;
+    }
 
-    protected override async Task OnInitializedAsync()
+        .timeline-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--atlas-accent);
+            border: 3px solid #ffffff;
+            cursor: grab;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+            transition: transform 0.15s ease;
+        }
+
+            .timeline-slider::-webkit-slider-thumb:hover {
+                transform: scale(1.15);
+            }
+
+        .timeline-slider::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--atlas-accent);
+            border: 3px solid #ffffff;
+            cursor: grab;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+        }
+
+    .timeline-tick {
+        cursor: pointer;
+        user-select: none;
+        padding: 4px 8px;
+        border-radius: 6px;
+        color: var(--atlas-muted);
+        transition: all 0.15s ease;
+    }
+
+        .timeline-tick:hover {
+            background-color: #f0ece3;
+            color: var(--atlas-ink);
+        }
+
+    .active-tick {
+        color: var(--atlas-accent);
+        background-color: var(--atlas-accent-soft);
+    }
+</style>
+
+@code {
+    private record TimelineMilestone(double Ma, string ShortLabel, string EpochTitle);
+
+    private readonly TimelineMilestone[] Milestones =
     {
-        sites = await Http.GetFromJsonAsync<List<Site>>("api/sites");
+        new(2.00,  "2.0 million", "The Dawn of Homo & Oldowan Tools"),
+        new(1.70,  "1.7 million", "The Age of Homo erectus (Out of Africa I)"),
+        new(1.40,  "1.4 million", "Expansion Across Eurasia"),
+        new(0.80,  "800,000",     "Early Acheulean & European Dispersal"),
+        new(0.50,  "500,000",     "The Age of Homo heidelbergensis"),
+        new(0.25,  "250,000",     "Middle Pleistocene & Early Neanderthals"),
+        new(0.13,  "130,000",     "Emergence of Early Homo sapiens"),
+        new(0.045, "45,000",      "Out of Africa II & Global Dispersal")
+    };
+
+    private int SliderValue = 700;
+    private List<Site>? sites;
+
+    private double CurrentMa
+    {
+        get
+        {
+            int idx = Math.Clamp(SliderValue / 100, 0, Milestones.Length - 2);
+            double fraction = (SliderValue - idx * 100) / 100.0;
+            return Milestones[idx].Ma + (Milestones[idx + 1].Ma - Milestones[idx].Ma) * fraction;
+        }
     }
 
     protected override async Task OnAfterRenderAsync(bool firstRender)
     {
-        if (sites != null && !mapRendered)
+        if (firstRender)
         {
-            mapRendered = true;
-            await JS.InvokeVoidAsync("loadMap", sites);
+            sites = await Http.GetFromJsonAsync<List<Site>>("api/sites");
+            if (sites != null)
+            {
+                await JS.InvokeVoidAsync("loadMap", sites, CurrentMa);
+            }
         }
+    }
+
+    private async Task OnSliderInput(ChangeEventArgs e)
+    {
+        if (int.TryParse(e.Value?.ToString(), out int val))
+        {
+            SliderValue = val;
+            await JS.InvokeVoidAsync("updateTimeline", CurrentMa);
+        }
+    }
+
+    private async Task JumpToMilestone(int index)
+    {
+        SliderValue = index * 100;
+        await JS.InvokeVoidAsync("updateTimeline", CurrentMa);
+    }
+
+    private string GetEpochTitle()
+    {
+        int nearest = (int)Math.Round(SliderValue / 100.0);
+        return Milestones[Math.Clamp(nearest, 0, Milestones.Length - 1)].EpochTitle;
+    }
+
+    private static string FormatAgeLabel(double ma)
+    {
+        if (ma >= 1.0)
+            return $"{ma:0.00} million years ago";
+
+        int years = (int)Math.Round(ma * 1_000_000 / 1000.0) * 1000;
+        return $"{years:N0} years ago";
     }
 }
