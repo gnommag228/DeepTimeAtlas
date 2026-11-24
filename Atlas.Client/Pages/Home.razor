@@ -6,7 +6,6 @@
 <PageTitle>Human Evolution Atlas — Interactive Map</PageTitle>
 
 <div class="container-fluid px-4 py-3" style="max-width: 1440px;">
-    
     <div class="rounded-4 p-3 p-md-4 mb-3 shadow-sm"
          style="background: var(--atlas-surface); border: 1px solid var(--atlas-border);">
         <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
@@ -29,7 +28,7 @@
             <input type="range"
                    class="timeline-slider w-100"
                    min="0"
-                   max="700"
+                   max="600"
                    step="1"
                    value="@SliderValue"
                    @oninput="OnSliderInput" />
@@ -42,14 +41,13 @@
                     <div class="text-center timeline-tick @(isActive ? "active-tick" : "")"
                          @onclick="() => JumpToMilestone(index)">
                         <div class="fw-semibold" style="font-size: 12px;">@Milestones[index].ShortLabel</div>
-                        <div style="font-size: 10px; opacity: 0.7;">years ago</div>
+                        <div style="font-size: 10px; opacity: 0.7;">@Milestones[index].SubLabel</div>
                     </div>
                 }
             </div>
         </div>
     </div>
 
-    
     <div class="rounded-4 overflow-hidden shadow-sm" style="border: 1px solid var(--atlas-border);">
         <div id="map" style="height: 640px; width: 100%;"></div>
     </div>
@@ -114,21 +112,20 @@
 </style>
 
 @code {
-    private record TimelineMilestone(double Ma, string ShortLabel, string EpochTitle);
+    private record TimelineMilestone(double Ma, string ShortLabel, string SubLabel, string EpochTitle);
 
     private readonly TimelineMilestone[] Milestones =
     {
-        new(2.00,  "2.0 million", "The Dawn of Homo & Oldowan Tools"),
-        new(1.70,  "1.7 million", "The Age of Homo erectus (Out of Africa I)"),
-        new(1.40,  "1.4 million", "Expansion Across Eurasia"),
-        new(0.80,  "800,000",     "Early Acheulean & European Dispersal"),
-        new(0.50,  "500,000",     "The Age of Homo heidelbergensis"),
-        new(0.25,  "250,000",     "Middle Pleistocene & Early Neanderthals"),
-        new(0.13,  "130,000",     "Emergence of Early Homo sapiens"),
-        new(0.045, "45,000",      "Out of Africa II & Global Dispersal")
+        new(2.00,  "2.0 million", "years ago",     "The Dawn of Homo & Oldowan Tools"),
+        new(1.40,  "1.4 million", "years ago",     "Out of Africa I & Eurasian Dispersal"),
+        new(0.80,  "800,000",     "years ago",     "Lower Pleistocene Dispersal Complete (800 ka)"),
+        new(0.30,  "300,000",     "years ago",     "Middle Pleistocene"),
+        new(0.07,  "70,000",      "years ago",     "Late Pleistocene"),
+        new(0.012, "12,000",      "years ago",     "End of Ice Age"),
+        new(0.006, "4,000 BCE",   "6,000 yrs ago", "Chalcolithic Era")
     };
 
-    private int SliderValue = 700;
+    private int SliderValue = 200;
     private List<Site>? sites;
 
     private double CurrentMa
@@ -179,7 +176,13 @@
         if (ma >= 1.0)
             return $"{ma:0.00} million years ago";
 
-        int years = (int)Math.Round(ma * 1_000_000 / 1000.0) * 1000;
-        return $"{years:N0} years ago";
+        int yearsAgo = (int)Math.Round(ma * 1_000_000 / 1000.0) * 1000;
+        if (yearsAgo <= 10_000)
+        {
+            int bce = Math.Max(4000, yearsAgo - 2000);
+            return $"{bce:N0} BCE ({yearsAgo:N0} years ago)";
+        }
+
+        return $"{yearsAgo:N0} years ago";
     }
 }

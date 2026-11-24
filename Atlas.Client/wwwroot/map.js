@@ -3,7 +3,7 @@
     routeItems: []
 };
 
-window.loadMap = (sites, initialMa = 0.045) => {
+window.loadMap = (sites, initialMa = 0.80) => {
     const container = document.getElementById('map');
     if (!container) return;
 
@@ -13,7 +13,7 @@ window.loadMap = (sites, initialMa = 0.045) => {
 
     const map = L.map('map', {
         zoomControl: true
-    }).setView([28.0, 38.0], 3);
+    }).setView([28.0, 45.0], 3);
 
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '© OpenStreetMap contributors',
@@ -62,94 +62,94 @@ function initSiteMarkers(map, sites) {
 function initMigrationRoutes(map) {
     const waves = [
         {
-            label: '<span class="wave-item"><span class="wave-swatch" style="color:#d9534f; border-top-style:solid;"></span><span><span class="wave-title">Out of Africa I</span><span class="wave-age">1.9–0.8 Ma</span></span></span>',
+            label: '<span class="wave-item"><span class="wave-swatch" style="color:#d9534f; border-top-style:solid;"></span><span><span class="wave-title">Out of Africa I</span><span class="wave-age">1.95–1.35 Ma</span></span></span>',
             color: '#d9534f',
             dashArray: null,
             routes: [
                 {
-                    name: 'Northern Corridor to Caucasus & Europe',
+                    name: 'East Africa to Levant & Caucasus',
                     species: 'Homo erectus / ergaster',
-                    age: '~1.95 – 1.20 Ma',
+                    age: '~1.95 – 1.65 Ma',
                     startMa: 1.95,
-                    endMa: 1.20,
-                    desc: 'Dispersal from East Africa via the Levantine corridor to Dmanisi (1.8 Ma) and Western Europe (Atapuerca).',
+                    endMa: 1.65,
+                    desc: 'Initial dispersal from East Africa along the Nile Valley through Ubeidiya to Dmanisi in the Caucasus.',
                     coords: [
-                        [-1.5, 36.0], [4.5, 36.5], [11.5, 41.0], [24.0, 33.0],
-                        [31.5, 35.0], [38.0, 41.0], [41.3, 44.3], [41.0, 29.0],
-                        [44.5, 15.0], [43.5, 3.0], [42.3, -3.5]
+                        [-2.90, 35.50], [4.00, 36.50], [11.50, 40.50], [24.00, 32.80],
+                        [30.10, 31.20], [32.68, 35.55], [37.50, 39.50], [41.33, 44.34]
                     ]
                 },
                 {
-                    name: 'Asian Dispersal (Java)',
+                    name: 'South Asian & Sundaland Dispersal (Java)',
                     species: 'Homo erectus',
-                    age: '~1.66 – 1.00 Ma',
-                    startMa: 1.66,
-                    endMa: 1.00,
-                    desc: 'Expansion from the Levantine corridor across South and Southeast Asia to Sundaland/Java (Sangiran, Mojokerto).',
+                    age: '~1.71 – 1.35 Ma',
+                    startMa: 1.71,
+                    endMa: 1.35,
+                    desc: 'Expansion from the Levantine corridor across Iran, Northern India, and Southeast Asia to Java (Mojokerto, Sangiran).',
                     coords: [
-                        [31.5, 35.0], [27.0, 56.0], [22.0, 72.0], [17.0, 96.0],
-                        [3.0, 102.0], [-7.4, 110.8]
-                    ]
-                },
-                {
-                    name: 'East Asian Branch (Northern China)',
-                    species: 'Homo erectus pekinensis',
-                    age: '~1.21 – 0.78 Ma',
-                    startMa: 1.21,
-                    endMa: 0.78,
-                    desc: 'Movement into East Asia reaching Nihewan Basin and Zhoukoudian.',
-                    coords: [
-                        [17.0, 96.0], [25.0, 103.0], [34.0, 110.0], [39.7, 115.9]
+                        [32.68, 35.55], [33.50, 44.00], [30.50, 53.00], [27.50, 62.00],
+                        [26.00, 74.00], [24.00, 86.00], [21.50, 98.00], [15.00, 98.50],
+                        [4.00, 102.00], [-2.50, 104.50], [-7.40, 111.50]
                     ]
                 }
             ]
         },
         {
-            label: '<span class="wave-item"><span class="wave-swatch" style="color:#e67e22; border-top-style:dashed;"></span><span><span class="wave-title">Middle Pleistocene</span><span class="wave-age">0.8–0.4 Ma</span></span></span>',
+            label: '<span class="wave-item"><span class="wave-swatch" style="color:#e67e22; border-top-style:dashed;"></span><span><span class="wave-title">European Dispersal</span><span class="wave-age">1.35–0.85 Ma</span></span></span>',
             color: '#e67e22',
             dashArray: '6, 6',
             routes: [
                 {
-                    name: 'Acheulean Expansion into Northern Europe',
-                    species: 'Homo heidelbergensis',
-                    age: '~0.80 – 0.40 Ma',
-                    startMa: 0.80,
-                    endMa: 0.40,
-                    desc: 'Spread of Mode 2 Acheulean handaxe technology into Central and Northwestern Europe (Mauer, Boxgrove).',
+                    name: 'Anatolian–Balkan Route to Central Europe',
+                    species: 'Homo antecessor / heidelbergensis',
+                    age: '~1.35 – 0.95 Ma',
+                    startMa: 1.35,
+                    endMa: 0.95,
+                    desc: 'Dispersal across Anatolia and the Balkans into Central Europe (Mauer).',
                     coords: [
-                        [11.5, 41.0], [31.5, 35.0], [40.0, 32.0], [42.0, 24.0],
-                        [47.5, 16.0], [49.3, 8.8], [50.8, -0.6]
+                        [37.50, 39.50], [39.50, 32.00], [41.20, 27.50],
+                        [44.50, 20.50], [47.20, 14.50], [49.40, 8.80], [50.20, 6.50]
+                    ]
+                },
+                {
+                    name: 'Western European Branch (Iberia)',
+                    species: 'Homo antecessor',
+                    age: '~1.04 – 0.85 Ma',
+                    startMa: 1.04,
+                    endMa: 0.85,
+                    desc: 'Southwestward expansion from Central Europe into the Iberian Peninsula (Gran Dolina).',
+                    coords: [
+                        [47.20, 14.50], [45.50, 8.50], [43.80, 3.00], [42.35, -3.52]
                     ]
                 }
             ]
         },
         {
-            label: '<span class="wave-item"><span class="wave-swatch" style="color:#2980b9; border-top-style:dotted;"></span><span><span class="wave-title">Out of Africa II</span><span class="wave-age">130–45 ka</span></span></span>',
+            label: '<span class="wave-item"><span class="wave-swatch" style="color:#2980b9; border-top-style:dotted;"></span><span><span class="wave-title">North Africa & East Asia</span><span class="wave-age">1.20–0.80 Ma</span></span></span>',
             color: '#2980b9',
             dashArray: '3, 6',
             routes: [
                 {
-                    name: 'Southern Coastal Dispersal',
-                    species: 'Homo sapiens',
-                    age: '~130 – 50 ka',
-                    startMa: 0.13,
-                    endMa: 0.05,
-                    desc: 'Coastal dispersal via Bab-el-Mandeb across Arabia and South Asia into Southeast Asia.',
+                    name: 'North African Corridor',
+                    species: 'Homo erectus / mauritanicus',
+                    age: '~1.20 – 0.80 Ma',
+                    startMa: 1.20,
+                    endMa: 0.80,
+                    desc: 'Westward dispersal from the Lower Nile across North Africa to Ternifine (Tighennif).',
                     coords: [
-                        [9.0, 40.0], [12.6, 43.3], [17.0, 54.0], [25.0, 62.0],
-                        [15.0, 74.0], [8.0, 77.5], [13.0, 80.3], [6.0, 95.0], [-6.0, 106.0]
+                        [30.10, 31.20], [31.20, 25.00], [32.00, 18.00],
+                        [33.20, 11.00], [34.80, 5.50], [35.42, 0.32]
                     ]
                 },
                 {
-                    name: 'Nile–Levantine Route into Europe',
-                    species: 'Homo sapiens',
-                    age: '~110 – 45 ka',
-                    startMa: 0.11,
-                    endMa: 0.045,
-                    desc: 'Dispersal from East Africa through the Nile Valley, Levant, and Anatolia into Europe (Cro-Magnon).',
+                    name: 'East Asian Branch (China)',
+                    species: 'Homo erectus pekinensis',
+                    age: '~1.15 – 0.80 Ma',
+                    startMa: 1.15,
+                    endMa: 0.80,
+                    desc: 'Northeastward expansion into East Asia reaching Yunxian, Lantian, and Zhoukoudian.',
                     coords: [
-                        [9.0, 40.0], [16.0, 32.5], [24.5, 32.9], [30.5, 34.5],
-                        [34.0, 36.0], [39.0, 33.0], [42.5, 25.0], [46.5, 14.0], [44.9, 1.0]
+                        [21.50, 98.00], [25.50, 104.50], [29.50, 110.50],
+                        [33.50, 115.00], [37.50, 116.50]
                     ]
                 }
             ]
