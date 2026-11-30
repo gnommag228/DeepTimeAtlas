@@ -36,25 +36,110 @@ function initSiteMarkers(map, sites) {
         html: '<div class="atlas-pin"></div>',
         iconSize: [18, 18],
         iconAnchor: [9, 9],
-        tooltipAnchor: [0, -12]
+        popupAnchor: [0, -10]
     });
 
     sites.forEach(site => {
         const marker = L.marker([site.latitude, site.longitude], { icon: siteIcon }).addTo(map);
 
-        const tooltipContent = `
-            <div style="text-align: center;">
-                <div style="font-weight: 600; font-size: 13px;">${site.name}</div>
-                <div style="font-size: 11px; color: #cfc9be;">${site.age}</div>
+        const imageUrl = site.imageUrl
+            || site.image
+            || site.photoUrl
+            || (site.artifacts && site.artifacts.length > 0 ? (site.artifacts[0].imageUrl || site.artifacts[0].image) : '');
+
+        const metaParts = [
+            site.country || site.region || site.location,
+            site.stoneIndustry || site.industry || site.species
+        ].filter(Boolean);
+
+        const metaHtml = metaParts.length > 0
+            ? `<div class="site-card-meta">${metaParts.join(' • ')}</div>`
+            : '';
+
+        const description = site.description || site.summary || '';
+        const descHtml = description
+            ? `<p class="site-card-desc">${description}</p>`
+            : '';
+
+        const mediaHtml = imageUrl
+            ? `
+                <div class="site-card-media">
+                    <img src="${imageUrl}" alt="${site.name}" onerror="this.parentElement.style.display='none'" />
+                    <span class="site-card-age-overlay">${site.age}</span>
+                </div>
+              `
+            : '';
+
+        const inlineAgeHtml = !imageUrl
+            ? `<div class="site-card-age-inline">${site.age}</div>`
+            : '';
+
+        const popupHtml = `
+            <div class="site-card">
+                ${mediaHtml}
+                <div class="site-card-body">
+                    ${metaHtml}
+                    <h5 class="site-card-title">${site.name}</h5>
+                    ${inlineAgeHtml}
+                    ${descHtml}
+                    <a href="/site/${site.id}" class="site-card-btn">
+                        Explore Site →
+                    </a>
+                </div>
             </div>
         `;
-        marker.bindTooltip(tooltipContent, {
-            direction: 'top',
-            className: 'atlas-tooltip'
+
+        marker.bindPopup(popupHtml, {
+            className: 'atlas-site-popup',
+            maxWidth: 280,
+            minWidth: 280,
+            autoPanPadding: false
+        });
+
+        let closeTimer = null;
+        let isPinned = false;
+
+        marker.on('mouseover', function () {
+            if (closeTimer) {
+                clearTimeout(closeTimer);
+                closeTimer = null;
+            }
+            this.openPopup();
+        });
+
+        marker.on('mouseout', function () {
+            if (isPinned) return;
+            closeTimer = setTimeout(() => {
+                marker.closePopup();
+            }, 260);
         });
 
         marker.on('click', function () {
-            window.location.href = '/site/' + site.id;
+            isPinned = true;
+            this.openPopup();
+        });
+
+        marker.on('popupopen', function (e) {
+            const popupEl = e.popup.getElement();
+            if (!popupEl) return;
+
+            popupEl.addEventListener('mouseenter', () => {
+                if (closeTimer) {
+                    clearTimeout(closeTimer);
+                    closeTimer = null;
+                }
+            });
+
+            popupEl.addEventListener('mouseleave', () => {
+                if (isPinned) return;
+                closeTimer = setTimeout(() => {
+                    marker.closePopup();
+                }, 220);
+            });
+        });
+
+        marker.on('popupclose', function () {
+            isPinned = false;
         });
     });
 }

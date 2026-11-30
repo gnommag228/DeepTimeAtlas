@@ -185,5 +185,16 @@
     "SpeciesId": 2,
     "ImageUrl": "https://archaeology.co.uk/wp-content/uploads/2014/02/Ashton-et-al.-Happisburgh-FIGURE-7.jpg",
     "AlternativeTaxonomy": "Earliest known human occupation site in Northern Europe; associated with early tool-makers, sometimes linked to Homo antecessor or ancestral European Homo heidelbergensis (sensu lato)."
+  },
+  {
+    "Id": 18,
+    "Name": "Tautavel",
+    "Location": "France",
+    "Latitude": 42.84,
+    "Longitude": 2.756,
+    "Age": "About 450 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Homo_erectus_tautavelensis.jpg/960px-Homo_erectus_tautavelensis.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": "450,000-year-old skull (Arago 21) discovered in Caune de l'Arago; classified as Homo erectus tautavelensis, a proposed subspecies of Homo erectus, or early European Homo heidelbergensis."
   }
 ]
