@@ -3,11 +3,11 @@
     "Id": 1,
     "Name": "Koobi Fora",
     "Location": "Kenya",
-    "Latitude": 3.947,
-    "Longitude": 36.186,
+    "Latitude": 3.9481,
+    "Longitude": 36.2053,
     "Age": "About 1.6 million ya.",
     "SpeciesId": 3,
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Homo_ergaster.jpg/960px-Homo_ergaster.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" ,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Homo_ergaster.jpg/960px-Homo_ergaster.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "AlternativeTaxonomy": "Classic Homo ergaster site; often classified under Homo erectus sensu lato."
   },
   {
@@ -25,8 +25,8 @@
     "Id": 3,
     "Name": "Dmanisi",
     "Location": "Georgia",
-    "Latitude": 41.332,
-    "Longitude": 44.204,
+    "Latitude": 41.3356,
+    "Longitude": 44.3442,
     "Age": "About 1.77 million ya.",
     "SpeciesId": 3,
     "ImageUrl": "https://atlasofhumanevolution.com/images/IconImages/Homo_Geo.JPG",
@@ -168,8 +168,8 @@
     "Id": 16,
     "Name": "Gran Dolina",
     "Location": "Spain",
-    "Latitude": 42.350,
-    "Longitude": -3.516,
+    "Latitude": 42.3522,
+    "Longitude": 3.5194,
     "Age": "About 936 thousand ya.",
     "SpeciesId": 2,
     "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/ATD_-_skelet.jpg",
@@ -182,7 +182,7 @@
     "Latitude": 52.827,
     "Longitude": 1.532,
     "Age": "About 900 thousand ya.",
-    "SpeciesId": 2,
+    "SpeciesId": 1,
     "ImageUrl": "https://archaeology.co.uk/wp-content/uploads/2014/02/Ashton-et-al.-Happisburgh-FIGURE-7.jpg",
     "AlternativeTaxonomy": "Earliest known human occupation site in Northern Europe; associated with early tool-makers, sometimes linked to Homo antecessor or ancestral European Homo heidelbergensis (sensu lato)."
   },
@@ -196,5 +196,18 @@
     "SpeciesId": 2,
     "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Homo_erectus_tautavelensis.jpg/960px-Homo_erectus_tautavelensis.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "AlternativeTaxonomy": "450,000-year-old skull (Arago 21) discovered in Caune de l'Arago; classified as Homo erectus tautavelensis, a proposed subspecies of Homo erectus, or early European Homo heidelbergensis."
+  },
+  {
+
+    "Id": 19,
+    "Name": "Ceprano",
+    "Location": "Italy",
+    "Latitude": 41.547,
+    "Longitude": 13.513,
+    "Age": "About 430-385 thousand ya.",
+    "SpeciesId": 1,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ceprano_updated_reconstruction.jpg/960px-Ceprano_updated_reconstruction.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Site of Ceprano Man (Argil calvarium); originally attributed to late Homo erectus, later proposed as a distinct species Homo cepranensis, and widely regarded as an ancestral or archaic form of Homo heidelbergensis."
   }
+
 ]
