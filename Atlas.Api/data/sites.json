@@ -208,6 +208,42 @@
     "SpeciesId": 1,
     "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ceprano_updated_reconstruction.jpg/960px-Ceprano_updated_reconstruction.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "AlternativeTaxonomy": "Site of Ceprano Man (Argil calvarium); originally attributed to late Homo erectus, later proposed as a distinct species Homo cepranensis, and widely regarded as an ancestral or archaic form of Homo heidelbergensis."
+  },
+  {
+
+    "Id": 20,
+    "Name": "Bodo",
+    "Location": "Ethiopia",
+    "Latitude": 10.583,
+    "Longitude": 40.533,
+    "Age": "About 559-740 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/bodo1111.jpg",
+    "AlternativeTaxonomy": " Site of the Bodo 1 cranium (Bodo D'Ar, Middle Awash); variously classified as Homo heidelbergensis, Homo rhodesiensis, late African Homo erectus, or archaic Homo sapiens, and proposed in 2021 as the holotype of Homo bodoensis."
+  },
+  {
+
+    "Id": 21,
+    "Name": "Ndutu",
+    "Location": "Tanzania",
+    "Latitude": -3.008,
+    "Longitude": 35.011,
+    "Age": "About 450 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Ndutu_digital_reconstruction.jpg/960px-Ndutu_digital_reconstruction.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Site of the Ndutu cranium (Lake Ndutu, western Serengeti); originally classified as African Homo erectus, and widely regarded as a transitional form assigned to Homo heidelbergensis, Homo rhodesiensis, or early archaic Homo sapiens."
+  },
+  {
+
+    "Id": 22,
+    "Name": "Longtandong",
+    "Location": "China",
+    "Latitude": 31.758,
+    "Longitude": 118.339,
+    "Age": "About 415 thousand ya.",
+    "SpeciesId": 1,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/hexian5_02.gif",
+    "AlternativeTaxonomy": "Site of Hexian Man (PA 830 calvaria from Longtandong Cave, Anhui); classified as late Middle Pleistocene Chinese Homo erectus (Homo erectus hexianensis), showing affinities with Zhoukoudian Homo erectus pekinensis and Javan Homo erectus."
   }
 
 ]
