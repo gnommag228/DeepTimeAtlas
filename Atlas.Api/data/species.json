@@ -20,6 +20,13 @@
     "name": "Homo ergaster",
     "description": "Early African hominin species, often considered the African counterpart or direct ancestor of Asian Homo erectus.",
     "colorHex": "#3357FF"
+  },
+  {
+    "Id": 4,
+    "slug": "Denisovan hominin",
+    "name": "Denisovan hominin",
+    "description": "Archaic Pleistocene hominins closely related to Neanderthals, ranging across Siberia, the Tibetan Plateau, and East Asia. Identified primarily through paleogenomics and ancient proteins, they interbred with both Neanderthals and early modern humans.",
+    "colorHex": "#6D597A"
   }
 
 ]

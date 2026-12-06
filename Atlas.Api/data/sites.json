@@ -244,6 +244,65 @@
     "SpeciesId": 1,
     "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/hexian5_02.gif",
     "AlternativeTaxonomy": "Site of Hexian Man (PA 830 calvaria from Longtandong Cave, Anhui); classified as late Middle Pleistocene Chinese Homo erectus (Homo erectus hexianensis), showing affinities with Zhoukoudian Homo erectus pekinensis and Javan Homo erectus."
-  }
+  },
+  {
 
+    "Id": 23,
+    "Name": "Florisbad",
+    "Location": "South Africa",
+    "Latitude": -28.769,
+    "Longitude": 26.070,
+    "Age": "About 259 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Florisbad.jpg",
+    "AlternativeTaxonomy": "Site of the Florisbad 1 partial cranium (Free State); originally designated as Homo (Africanthropus) helmei, and variously classified as Homo rhodesiensis, Homo heidelbergensis, or early archaic Homo sapiens displaying a mosaic of archaic and modern human traits."
+  },
+  {
+
+    "Id": 24,
+    "Name": "Kabwe",
+    "Location": "Zambia",
+    "Latitude": -14.444,
+    "Longitude": 28.436,
+    "Age": "About 299 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Broken_Hill_Skull_%28Replica01%29.jpg/960px-Broken_Hill_Skull_%28Replica01%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Site of the Kabwe 1 cranium (Broken Hill 1, Central Province); holotype of Homo rhodesiensis, widely classified as African Homo heidelbergensis or archaic Homo sapiens, and grouped into Homo bodoensis in recent taxonomic revisions."
+  },
+  {
+
+    "Id": 25,
+    "Name": "Penghu Channel",
+    "Location": "Taiwan",
+    "Latitude": 23.280,
+    "Longitude": 119.820,
+    "Age": "About  thousand ya.",
+    "SpeciesId":4,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/The_Fossil_of_Mandible_of_Penghu_1.jpg/1280px-The_Fossil_of_Mandible_of_Penghu_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": ""
+  },
+  {
+
+    "Id": 26,
+    "Name": "Dali",
+    "Location": "China",
+    "Latitude": 34.867,
+    "Longitude": 109.733,
+    "Age": "About 200-230 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Dali.jpg",
+    "AlternativeTaxonomy": "Site of the Dali cranium (Tianshuigou, Dali County, Shaanxi); originally described as early Homo sapiens (Homo sapiens daliensis), and variously classified as Homo heidelbergensis, late East Asian Homo erectus, or part of the Homo longi / Denisovan clade."
+  },
+  {
+
+    "Id": 27,
+    "Name": "Jinniushan",
+    "Location": "China",
+    "Latitude": 40.575,
+    "Longitude": 122.444,
+    "Age": "About 200-280 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Jinniushan.jpg",
+    "AlternativeTaxonomy": "Site of the Jinniushan partial skeleton (Cave A, Mount Jinniu, Liaoning); originally classified as early archaic Homo sapiens, and variously assigned to Homo heidelbergensis, late East Asian Homo erectus, or the Homo longi / Denisovan clade."
+  }
 ]
