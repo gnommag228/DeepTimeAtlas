@@ -1,6 +1,6 @@
 [
   {
-    "Id": 1,  
+    "Id": 1,
     "slug": "homo-erectus",
     "name": "Homo erectus",
     "description": "Early human species.",
@@ -27,6 +27,20 @@
     "name": "Denisovan hominin",
     "description": "Archaic Pleistocene hominins closely related to Neanderthals, ranging across Siberia, the Tibetan Plateau, and East Asia. Identified primarily through paleogenomics and ancient proteins, they interbred with both Neanderthals and early modern humans.",
     "colorHex": "#6D597A"
+  },
+  {
+    "Id": 5,
+    "slug": "homo-neanderthalensis",
+    "name": "Homo neanderthalensis",
+    "description": "Eurasian archaic humans adapted to cold Pleistocene environments, known for Mousterian stone tools, complex social behavior, symbolic practices, and interbreeding with early Homo sapiens and Denisovans.",
+    "colorHex": "#C85A32"
+  },
+  {
+    "Id": 6,
+    "slug": "homo-sapiens",
+    "name": "Homo sapiens",
+    "description": "Anatomically modern humans originating in Africa around 300,000 years ago, characterized by advanced symbolic thought, complex language, technological innovation, and global dispersal.",
+    "colorHex": "#3B7A57"
   }
 
 ]

@@ -204,7 +204,7 @@
     "Location": "Italy",
     "Latitude": 41.547,
     "Longitude": 13.513,
-    "Age": "About 430-385 thousand ya.",
+    "Age": "About 430 - 385 thousand ya.",
     "SpeciesId": 1,
     "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ceprano_updated_reconstruction.jpg/960px-Ceprano_updated_reconstruction.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "AlternativeTaxonomy": "Site of Ceprano Man (Argil calvarium); originally attributed to late Homo erectus, later proposed as a distinct species Homo cepranensis, and widely regarded as an ancestral or archaic form of Homo heidelbergensis."
@@ -216,7 +216,7 @@
     "Location": "Ethiopia",
     "Latitude": 10.583,
     "Longitude": 40.533,
-    "Age": "About 559-740 thousand ya.",
+    "Age": "About 559 - 740 thousand ya.",
     "SpeciesId": 2,
     "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/bodo1111.jpg",
     "AlternativeTaxonomy": " Site of the Bodo 1 cranium (Bodo D'Ar, Middle Awash); variously classified as Homo heidelbergensis, Homo rhodesiensis, late African Homo erectus, or archaic Homo sapiens, and proposed in 2021 as the holotype of Homo bodoensis."
@@ -276,8 +276,8 @@
     "Location": "Taiwan",
     "Latitude": 23.280,
     "Longitude": 119.820,
-    "Age": "About  thousand ya.",
-    "SpeciesId":4,
+    "Age": "About 130 - 190 thousand ya.",
+    "SpeciesId": 4,
     "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/The_Fossil_of_Mandible_of_Penghu_1.jpg/1280px-The_Fossil_of_Mandible_of_Penghu_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "AlternativeTaxonomy": ""
   },
@@ -288,7 +288,7 @@
     "Location": "China",
     "Latitude": 34.867,
     "Longitude": 109.733,
-    "Age": "About 200-230 thousand ya.",
+    "Age": "About 200 - 230 thousand ya.",
     "SpeciesId": 2,
     "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Dali.jpg",
     "AlternativeTaxonomy": "Site of the Dali cranium (Tianshuigou, Dali County, Shaanxi); originally described as early Homo sapiens (Homo sapiens daliensis), and variously classified as Homo heidelbergensis, late East Asian Homo erectus, or part of the Homo longi / Denisovan clade."
@@ -300,9 +300,86 @@
     "Location": "China",
     "Latitude": 40.575,
     "Longitude": 122.444,
-    "Age": "About 200-280 thousand ya.",
+    "Age": "About 200 - 280 thousand ya.",
     "SpeciesId": 2,
     "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Jinniushan.jpg",
     "AlternativeTaxonomy": "Site of the Jinniushan partial skeleton (Cave A, Mount Jinniu, Liaoning); originally classified as early archaic Homo sapiens, and variously assigned to Homo heidelbergensis, late East Asian Homo erectus, or the Homo longi / Denisovan clade."
+  },
+  {
+    "Id": 28,
+    "Name": "Zuttiyeh Cave",
+    "Location": "Israel",
+    "Latitude": 32.856,
+    "Longitude": 35.502,
+    "Age": "About 200 - 250 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/zuttiyeh.jpg",
+    "AlternativeTaxonomy": "Site of the Zuttiyeh 1 partial cranium (Galilee Man / Galilee Skull, Mugharet el-Zuttiyeh, Nahal Amud); originally assigned to Homo neanderthalensis (or Palaeoanthropus palestinensis), and widely regarded as Homo heidelbergensis, archaic Homo sapiens, or a generalized Levantine ancestor to later Neanderthals and modern humans."
+  },
+  {
+    "Id": 29,
+    "Name": "Petralona Cave",
+    "Location": "Greece",
+    "Latitude": 40.370,
+    "Longitude": 23.159,
+    "Age": "About 150 - 250 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Petralona.jpg",
+    "AlternativeTaxonomy": "Site of the Petralona 1 cranium (Chalkidiki); originally named Archanthropus europaeus petraloniensis, and widely classified as European Homo heidelbergensis, late Homo erectus, or an early representative of the Neanderthal lineage (Homo neanderthalensis)."
+  },
+  {
+    "Id": 30,
+    "Name": "Vertesszollos",
+    "Location": "Hungary",
+    "Latitude": 47.624,
+    "Longitude": 18.380,
+    "Age": "About 185 - 210 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Homo_erectus_palaeohungaricus.JPG/1280px-Homo_erectus_palaeohungaricus.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Site of the Vértesszőlős 2 occipital bone (nicknamed \"Samu\") and Vértesszőlős 1 deciduous teeth; originally described as Homo (erectus) seu sapiens palaeohungaricus, and widely classified as European Homo heidelbergensis, late Homo erectus, or an early member of the Neanderthal lineage."
+  },
+  {
+    "Id": 31,
+    "Name": "Steinheim an der Murr",
+    "Location": "Germany",
+    "Latitude": 48.967,
+    "Longitude": 9.283,
+    "Age": "About 225 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/shteinheim1.jpg",
+    "AlternativeTaxonomy": "Site of the Steinheim cranium (Sigrist gravel pit, Steinheim an der Murr, Baden-Württemberg); originally named Homo steinheimensis, and widely classified as European Homo heidelbergensis or an early representative of the Neanderthal lineage (pre-Neanderthal / early Homo neanderthalensis)."
+  },
+  {
+    "Id": 32,
+    "Name": "Swanscombe",
+    "Location": "United Kingdom",
+    "Latitude": 51.443,
+    "Longitude": 0.303,
+    "Age": "About 400 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/swanscombe_107_var1.jpg",
+    "AlternativeTaxonomy": "Site of the Swanscombe partial cranium (occipital and two parietal bones from Barnfield Pit, Kent); historically classified as early Homo sapiens (Homo sapiens swanscombensis), and widely assigned to European Homo heidelbergensis or an early representative of the Neanderthal lineage (pre-Neanderthal)."
+  },
+  {
+    "Id": 33,
+    "Name": "Boxgrove",
+    "Location": "United Kingdom",
+    "Latitude": 50.869,
+    "Longitude": -0.713,
+    "Age": "About 500 thousand ya.",
+    "SpeciesId": 2,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Boxgrove1.jpg",
+    "AlternativeTaxonomy": "Site of Boxgrove 1 (a robust partial left tibia) and Boxgrove 2 (two lower incisors) from Eartham Pit, West Sussex; widely classified as European Homo heidelbergensis, and also considered an early representative of the Neanderthal lineage (pre-Neanderthal) or late Homo erectus."
+  },
+  {
+    "Id": 34,
+    "Name": "Sima de los Huesos",
+    "Location": "Spain",
+    "Latitude": 42.350,
+    "Longitude": -3.519,
+    "Age": "About 325 - 600 thousand ya.",
+    "SpeciesId": 1,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Sima-de-los-Huesos-5_.jpg",
+    "AlternativeTaxonomy": "Site of Cranium 5 (\"Miguelón\") and remains of at least 28 hominin individuals from Sima de los Huesos (Sierra de Atapuerca, Burgos); traditionally classified as European Homo heidelbergensis, though cranial morphology and 2016 ancient nuclear DNA analyses place this population on the early Neanderthal lineage (early Homo neanderthalensis / pre-Neanderthal clade)."
   }
 ]
