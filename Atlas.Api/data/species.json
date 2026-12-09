@@ -41,6 +41,13 @@
     "name": "Homo sapiens",
     "description": "Anatomically modern humans originating in Africa around 300,000 years ago, characterized by advanced symbolic thought, complex language, technological innovation, and global dispersal.",
     "colorHex": "#3B7A57"
+  },
+  {
+    "Id": 7,
+    "slug": "homo-helmei",
+    "name": "Homo helmei",
+    "description": "Transitional African Middle-to-Late Pleistocene hominins (circa 300,000–130,000 years ago) bridging archaic Homo heidelbergensis / Homo rhodesiensis and anatomically modern Homo sapiens, characterized by a mosaic of modern braincase expansion and retained archaic brow ridges.",
+    "colorHex": "#2E858C"
   }
 
 ]

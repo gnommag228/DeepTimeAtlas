@@ -253,7 +253,7 @@
     "Latitude": -28.769,
     "Longitude": 26.070,
     "Age": "About 259 thousand ya.",
-    "SpeciesId": 2,
+    "SpeciesId": 7,
     "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Florisbad.jpg",
     "AlternativeTaxonomy": "Site of the Florisbad 1 partial cranium (Free State); originally designated as Homo (Africanthropus) helmei, and variously classified as Homo rhodesiensis, Homo heidelbergensis, or early archaic Homo sapiens displaying a mosaic of archaic and modern human traits."
   },
@@ -381,5 +381,82 @@
     "SpeciesId": 1,
     "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Sima-de-los-Huesos-5_.jpg",
     "AlternativeTaxonomy": "Site of Cranium 5 (\"Miguelón\") and remains of at least 28 hominin individuals from Sima de los Huesos (Sierra de Atapuerca, Burgos); traditionally classified as European Homo heidelbergensis, though cranial morphology and 2016 ancient nuclear DNA analyses place this population on the early Neanderthal lineage (early Homo neanderthalensis / pre-Neanderthal clade)."
+  },
+  {
+    "Id": 35,
+    "Name": "Klasies River Caves",
+    "Location": "South Africa",
+    "Latitude": -34.108,
+    "Longitude": 24.390,
+    "Age": "About 90-118 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/klasies.jpg",
+    "AlternativeTaxonomy": "Site of early Middle Stone Age human remains (mandibles, frontal fragment KRM 16425, teeth, and postcranial elements from Klasies River Main Site, Caves 1–2); classified as early anatomically modern Homo sapiens (historically compared with Homo sapiens capensis) exhibiting a mosaic of modern cranial traits and some archaic mandibular features."
+  },
+  {
+    "Id": 36,
+    "Name": "Elandsfontein",
+    "Location": "South Africa",
+    "Latitude": -33.083,
+    "Longitude": 18.267,
+    "Age": "About 400-700 thousand ya.",
+    "SpeciesId": 1,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Saldanha11111.jpg",
+    "AlternativeTaxonomy": "Site of the Saldanha cranium (Elandsfontein 1 / Hopefield skull, Western Cape); originally designated as Homo saldanensis, closely allied with Kabwe 1 (Homo rhodesiensis), and widely classified as African Homo heidelbergensis or Homo bodoensis."
+  },
+  {
+    "Id": 37,
+    "Name": "Omo Kibish",
+    "Location": "Ethiopia",
+    "Latitude": 5.410,
+    "Longitude": 35.941,
+    "Age": "About 195-233 thousand ya.",
+    "SpeciesId": 7,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/omo2.jpg",
+    "AlternativeTaxonomy": "Site of the Omo II calvaria (Paul's Hominid Site / PHS, Kibish Formation, Lower Omo Valley); classified as early Homo sapiens, though noticeably more robust and archaic in cranial vault morphology than the contemporaneous Omo I cranium, leading some researchers to view it as transitional between African Homo heidelbergensis / Homo rhodesiensis and modern humans."
+  },
+  {
+    "Id": 38,
+    "Name": "Herto Bouri",
+    "Location": "Ethiopia",
+    "Latitude": 10.260,
+    "Longitude": 40.556,
+    "Age": "About 154-160 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Herto2.jpg",
+    "AlternativeTaxonomy": "Site of the Herto crania (adult BOU-VP-16/1, partial adult BOU-VP-16/2, and juvenile BOU-VP-16/5 from the Upper Herto Member, Bouri Formation, Middle Awash); holotype of the extinct subspecies Homo sapiens idaltu, representing early anatomically modern humans with retained archaic cranial robustness (occasionally grouped with transitional African forms such as Homo helmei)."
+  },
+  {
+    "Id": 39,
+    "Name": "Jebel Irhoud",
+    "Location": "Morocco",
+    "Latitude": 31.855,
+    "Longitude": -8.873,
+    "Age": "About 300-315 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/irhoud1.jpg",
+    "AlternativeTaxonomy": "Site of the Irhoud hominin remains (including crania Irhoud 1 and 2, juvenile mandible Irhoud 3, facial skeleton Irhoud 10, and mandible Irhoud 11); originally described as North African Neanderthals, later assigned to Homo helmei or archaic Homo sapiens, and widely recognized since 2017 as the oldest known basal Homo sapiens, combining modern facial morphology with an archaic, elongated braincase."
+  },
+  {
+    "Id": 40,
+    "Name": "Hathnora",
+    "Location": "India",
+    "Latitude": 22.867,
+    "Longitude": 77.883,
+    "Age": "About 400-500 thousand ya.",
+    "SpeciesId": 1,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/narmada.jpg",
+    "AlternativeTaxonomy": "Site of the Narmada calvaria (Hathnora 1, Narmada Valley, Madhya Pradesh); originally described as Homo erectus narmadensis, and widely classified as Homo heidelbergensis, archaic Homo sapiens, or a late South Asian representative of Homo erectus (occasionally compared with the East Asian Homo longi / Denisovan group)."
+  },
+  {
+    "Id": 41,
+    "Name": "Maba",
+    "Location": "China",
+    "Latitude": 24.684,
+    "Longitude": 113.592,
+    "Age": "About 129-135 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Mapa1.jpg",
+    "AlternativeTaxonomy": "Site of the Maba 1 partial cranium (Shizishan / Lion Rock Cave, Qujiang, Guangdong); originally described as an early Paleanthropic form with Neanderthal-like traits, and variously classified as Homo heidelbergensis, archaic Homo sapiens, or part of the East Asian Homo longi / Denisovan clade."
   }
 ]
