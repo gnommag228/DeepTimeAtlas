@@ -458,5 +458,71 @@
     "SpeciesId": 6,
     "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Mapa1.jpg",
     "AlternativeTaxonomy": "Site of the Maba 1 partial cranium (Shizishan / Lion Rock Cave, Qujiang, Guangdong); originally described as an early Paleanthropic form with Neanderthal-like traits, and variously classified as Homo heidelbergensis, archaic Homo sapiens, or part of the East Asian Homo longi / Denisovan clade."
+  },
+  {
+    "Id": 42,
+    "Name": "Teshik-Tash",
+    "Location": "Uzbekistan",
+    "Latitude": 38.133,
+    "Longitude": 67.067,
+    "Age": "About 70????????dasha dura thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu0jxclW_CSs_G6H0AZcQT_6-DMQDS2w7QPqzLtgMgyw&s=10",
+    "AlternativeTaxonomy": "Site of the Teshik-Tash 1 juvenile cranium and partial skeleton (Baysuntau Mountains, Surxondaryo Region); classified as Homo neanderthalensis (confirmed by 2007 ancient mitochondrial DNA analysis), representing one of the easternmost known Neanderthal sites, accompanied by Mousterian tools and a ring of Siberian ibex horns."
+  },
+  {
+    "Id": 43,
+    "Name": "Tabun Cave",
+    "Location": "Israel",
+    "Latitude": 32.670,
+    "Longitude": 34.965,
+    "Age": "About 100-140 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/%D0%A2%D0%B0%D0%B1%D1%83%D0%BD1.jpg",
+    "AlternativeTaxonomy": "Site of the Tabun C1 female skeleton and Tabun C2 mandible (Mugharet et-Tabun, Nahal Me'arot, Mount Carmel); Tabun C1 is classified as Homo neanderthalensis, whereas the more robust Tabun C2 mandible has been variously assigned to Homo neanderthalensis, early Homo sapiens, or an archaic Levantine transitional population."
+  },
+  {
+    "Id": 44,
+    "Name": "Karain Cave",
+    "Location": "Turkey",
+    "Latitude": 37.078,
+    "Longitude": 30.571,
+    "Age": "About 160-200 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://cdn.idaprikol.ru/images/f2f2e6489ef4b3f2c53a5420e80bd05617cc7592fc40cb7f1de7cd955eb6fa69_1.jpg",
+    "AlternativeTaxonomy": "Site of Middle Paleolithic hominin remains (deciduous and permanent teeth and cranial fragments from Karain Chamber E, initially excavated by Kılıç Kökten); classified as Homo neanderthalensis based on diagnostic Neanderthal dental morphology, representing rare Pleistocene hominin fossils from Anatolia linking European and Levantine populations."
+  },
+  {
+    "Id": 45,
+    "Name": "Saccopastore",
+    "Location": "Italy",
+    "Latitude": 41.935,
+    "Longitude": 12.532,
+    "Age": "About 250 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/%D0%A1%D0%B0%D0%BA%D0%BA%D0%BE%D0%BF%D0%B0%D1%81%D1%82%D0%BE%D1%80%D0%B5-1.jpg",
+    "AlternativeTaxonomy": "Site of the Saccopastore 1 and Saccopastore 2 crania (Aniene River valley, Rome); originally described as Palaeoanthropus aniensis and classified as early Homo neanderthalensis, combining characteristic Neanderthal midfacial prognathism with a slightly higher, more archaic cranial vault."
+  },
+  {
+    "Id": 46,
+    "Name": "Biache-Saint-Vaast",
+    "Location": "France",
+    "Latitude": 50.312,
+    "Longitude": 2.945,
+    "Age": "About 175 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Cr%C3%A2ne_peut-%C3%AAtre_f%C3%A9minin_de_Biache_1%2C_Biache-Saint-Vaast%2C_France_-_01.jpg/960px-Cr%C3%A2ne_peut-%C3%AAtre_f%C3%A9minin_de_Biache_1%2C_Biache-Saint-Vaast%2C_France_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20180421094311",
+    "AlternativeTaxonomy": "Site of the Biache-Saint-Vaast 1 and Biache-Saint-Vaast 2 partial crania (Scarpe Valley, Pas-de-Calais); classified as early Homo neanderthalensis (pre-Neanderthal lineage), displaying diagnostic derived Neanderthal traits such as a suprainiac fossa and incipient occipital bun alongside retained archaic features shared with European Homo heidelbergensis."
+  },
+  {
+    "Id": 47,
+    "Name": "Krapina",
+    "Location": "Croatia",
+    "Latitude": 46.165,
+    "Longitude": 15.864,
+    "Age": "About 110-137 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_fossils/Krapina-%D1%87%D0%B5%D1%80%D0%B5%D0%BF%D0%B0.jpg",
+    "AlternativeTaxonomy": "Site of the largest known assemblage of Neanderthal skeletal remains (nearly 900 fragments representing dozens of individuals, including the well-preserved Krapina 3 cranium, excavated at Hušnjakovo rock shelter by Dragutin Gorjanović-Kramberger); originally described as Homo primigenius (or Homo krapinensis) and firmly classified as Homo neanderthalensis, notable for Mousterian tools, cut-marked bones, and modified white-tailed eagle talons."
   }
 ]
