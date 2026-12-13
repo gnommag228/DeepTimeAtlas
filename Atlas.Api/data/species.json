@@ -48,6 +48,13 @@
     "name": "Homo helmei",
     "description": "Transitional African Middle-to-Late Pleistocene hominins (circa 300,000–130,000 years ago) bridging archaic Homo heidelbergensis / Homo rhodesiensis and anatomically modern Homo sapiens, characterized by a mosaic of modern braincase expansion and retained archaic brow ridges.",
     "colorHex": "#2E858C"
+  },
+  {
+    "Id": 8,
+    "Name": "Homo floresiensis",
+    "Slug": "homo-floresiensis",
+    "Description": "An extinct, small-bodied hominin species (nicknamed 'the Hobbit') endemic to the Indonesian island of Flores during the Late Pleistocene (~100–60 thousand years ago). Standing around 1.06 m tall with an endocranial volume of ~380–420 cm³, Homo floresiensis combined a mosaic of primitive, Australopithecus- and early Homo-like postcranial traits with advanced stone tool use, likely evolving via insular dwarfism from an early Asian Homo erectus ancestor.",
+    "ColorHex": "#4A7C59"
   }
 
 ]
