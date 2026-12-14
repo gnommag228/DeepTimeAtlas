@@ -612,6 +612,107 @@
     "SpeciesId": 5,
     "ImageUrl": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/images/portrait/NHB2014-02868%20La%20Quina_p.jpg.webp?itok=8snOaLve",
     "AlternativeTaxonomy": "Site of classic Western European Homo neanderthalensis remains representing over 20 individuals (including the La Quina 5 adult partial skeleton and cranium discovered in 1911 and the La Quina 18 child cranium discovered in 1915, excavated in the Voultron Valley near Gardes-le-Pontaroux, Charente by Léon Henri-Martin); type locality of the Quina Mousterian lithic industry, characterized by thick, heavily retouched convex side-scrapers."
-  }
+  },
+  {
+    "Id": 56,
+    "Name": "Denisova Cave",
+    "Location": "Russia",
+    "Latitude": 51.3975,
+    "Longitude": 84.6761,
+    "Age": "About 50-200 thousand ya.",
+    "SpeciesId": 4,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Denisova_Molar.jpg/960px-Denisova_Molar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Type locality of the Denisovans (Denisovan hominin, Altai Mountains, Siberia); identified via paleogenomics from the Denisova 3 finger phalanx and represented by large molars, cranial fragments, and Denisova 11 ('Denny', a first-generation hybrid with a Neanderthal mother and Denisovan father), constituting an archaic Pleistocene sister group to Homo neanderthalensis."
+  },
+  {
+    "Id": 57,
+    "Name": "Kebara Cave",
+    "Location": "Israel",
+    "Latitude": 32.558,
+    "Longitude": 34.937,
+    "Age": "About 60 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Neanderthal-burial.gif/960px-Neanderthal-burial.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Site of the Kebara 2 ('Moshe') adult male Neanderthal skeleton and Kebara 1 infant remains (Mount Carmel, excavated by Moshe Stekelis, Ofer Bar-Yosef, and Bernard Vandermeersch); classified as Levantine Homo neanderthalensis, famous for preserving the first known Neanderthal hyoid bone (supporting speech capability), an intact pelvis and thorax, and an intentional Mousterian burial missing its cranium."
+  },
+  {
+    "Id": 58,
+    "Name": "Amud Cave",
+    "Location": "Israel",
+    "Latitude": 32.867,
+    "Longitude": 35.502,
+    "Age": "About 50-70 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Amud_1_NMNH.jpg/960px-Amud_1_NMNH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Site of the Amud 1 adult male skeleton and Amud 7 infant burial (Mugharet el-Amud, Nahal Amud, Upper Galilee, excavated by Hisashi Suzuki in 1961 and Yoel Rak in the 1990s); classified as late Levantine Homo neanderthalensis, notable for Amud 1's tall stature (~1.78 m) and the largest known cranial capacity (~1,740 cm³) of any fossil hominin, as well as the intentional burial of Amud 7 with a red deer maxilla."
+  },
+  {
+    "Id": 59,
+    "Name": "Shanidar Cave",
+    "Location": "Iraq",
+    "Latitude": 36.835,
+    "Longitude": 44.221,
+    "Age": "About 45-75 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Shanidar_skull.jpg/960px-Shanidar_skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Site of ten classic Zagros Homo neanderthalensis individuals (Shanidar 1–10, excavated in the Bradost Mountain by Ralph Solecki in 1951–1960) plus the articulated Shanidar Z burial; renowned for Shanidar 1 ('Nandy'), an elderly male who survived severe disabling trauma—demonstrating long-term social care—as well as Shanidar 3 (healed rib puncture wound) and the Shanidar 4 / Shanidar Z mortuary cluster."
+  },
+ 
+    {
+      "Id": 60,
+      "Name": "Lynford",
+      "Location": "United Kingdom",
+      "Latitude": 52.515,
+      "Longitude": 0.675,
+      "Age": "About 60-65 thousand ya.",
+      "SpeciesId": 5,
+      "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lynford_Hand_axe-Discoid.jpg/250px-Lynford_Hand_axe-Discoid.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "AlternativeTaxonomy": "Middle Paleolithic Mousterian archaeological and mammoth butchery site (Lynford Quarry, Norfolk, excavated in 2002); yields no hominin skeletal remains (indicated by a stone tool marker), but its distinctive bout coupé flint handaxes and Mousterian lithic assemblage are firmly attributed to British Homo neanderthalensis."
+    },
+    {
+      "Id": 61,
+      "Name": "Engis",
+      "Location": "Belgium",
+      "Latitude": 50.592,
+      "Longitude": 5.408,
+      "Age": "About 40-50 thousand ya.",
+      "SpeciesId": 5,
+      "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Engis_2_Schaedel_3.jpg/960px-Engis_2_Schaedel_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "AlternativeTaxonomy": "Site of the Engis 2 Neanderthal child cranium (aged ~4–5 years, discovered in 1829–1830 by Philippe-Charles Schmerling at the Awirs/Schmerling Caves near Liège—the first Neanderthal fossil ever found, though only recognized decades later); classified as late Western European Homo neanderthalensis."
+    },
+    {
+      "Id": 62,
+      "Name": "Spy",
+      "Location": "Belgium",
+      "Latitude": 50.480,
+      "Longitude": 4.674,
+      "Age": "About 40-44 thousand ya.",
+      "SpeciesId": 5,
+      "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Spy_Skull.jpg/960px-Spy_Skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "AlternativeTaxonomy": "Site of the Spy 1 and Spy 2 adult partial skeletons (Grotte de Spy / Betche aux Rotches, Namur, excavated in 1886 by Marcel De Puydt, Max Lohest, and Julien Fraipont); classified as late Western European Homo neanderthalensis, pivotal in establishing the anatomical reality of Neanderthals as a distinct fossil human group rather than pathological modern humans."
+    },
+    {
+      "Id": 63,
+      "Name": "La Ferrassie",
+      "Location": "France",
+      "Latitude": 44.952,
+      "Longitude": 0.938,
+      "Age": "About 40-54 thousand ya.",
+      "SpeciesId": 5,
+      "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Ferrassie_skull.jpg/960px-Ferrassie_skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "AlternativeTaxonomy": "Site of classic Western European Homo neanderthalensis burials representing at least eight individuals (including the nearly complete La Ferrassie 1 adult male skeleton and La Ferrassie 2 adult female, excavated in Dordogne by Denis Peyrony and Louis Capitan in 1909–1921); type specimen of classic Neanderthal cranial morphology and key evidence for Mousterian mortuary practices."
+    },
+    {
+      "Id": 64,
+      "Name": "Banyoles",
+      "Location": "Spain",
+      "Latitude": 42.126,
+      "Longitude": 2.757,
+      "Age": "About 45-66 thousand ya.",
+      "SpeciesId": 5,
+      "ImageUrl": "https://epopee-sapiens.com/wp-content/uploads/2026/08/moulages-fossiles-banyo.jpg",
+      "AlternativeTaxonomy": "Site of the Banyoles 1 adult mandible (discovered in 1887 in a travertine quarry near Lake Banyoles, Catalonia); traditionally classified as Western European Homo neanderthalensis, though recent 3D geometric morphometric analyses note the absence of classic derived Neanderthal mandibular traits and suggest affinities with early Homo sapiens or an archaic/admixed European population."
+    }
+  
 
 ]
