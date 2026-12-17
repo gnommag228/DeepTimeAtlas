@@ -702,17 +702,324 @@
       "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Ferrassie_skull.jpg/960px-Ferrassie_skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "AlternativeTaxonomy": "Site of classic Western European Homo neanderthalensis burials representing at least eight individuals (including the nearly complete La Ferrassie 1 adult male skeleton and La Ferrassie 2 adult female, excavated in Dordogne by Denis Peyrony and Louis Capitan in 1909–1921); type specimen of classic Neanderthal cranial morphology and key evidence for Mousterian mortuary practices."
     },
-    {
-      "Id": 64,
-      "Name": "Banyoles",
-      "Location": "Spain",
-      "Latitude": 42.126,
-      "Longitude": 2.757,
-      "Age": "About 45-66 thousand ya.",
-      "SpeciesId": 5,
-      "ImageUrl": "https://epopee-sapiens.com/wp-content/uploads/2026/08/moulages-fossiles-banyo.jpg",
-      "AlternativeTaxonomy": "Site of the Banyoles 1 adult mandible (discovered in 1887 in a travertine quarry near Lake Banyoles, Catalonia); traditionally classified as Western European Homo neanderthalensis, though recent 3D geometric morphometric analyses note the absence of classic derived Neanderthal mandibular traits and suggest affinities with early Homo sapiens or an archaic/admixed European population."
-    }
-  
+  {
+    "Id": 64,
+    "Name": "Banyoles",
+    "Location": "Spain",
+    "Latitude": 42.126,
+    "Longitude": 2.757,
+    "Age": "About 45-66 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://epopee-sapiens.com/wp-content/uploads/2026/08/moulages-fossiles-banyo.jpg",
+    "AlternativeTaxonomy": "Site of the Banyoles 1 adult mandible (discovered in 1887 in a travertine quarry near Lake Banyoles, Catalonia); traditionally classified as Western European Homo neanderthalensis, though recent 3D geometric morphometric analyses note the absence of classic derived Neanderthal mandibular traits and suggest affinities with early Homo sapiens or an archaic/admixed European population."
+  },
+  {
+    "Id": 65,
+    "Name": "Gibraltar (Forbes' Quarry)",
+    "Location": "Gibraltar",
+    "Latitude": 36.146,
+    "Longitude": -5.347,
+    "Age": "About 30-50 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Neanderthal_skull_from_Forbes%27_Quarry.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "AlternativeTaxonomy": "Site of the Gibraltar 1 adult female Neanderthal cranium (discovered in 1848 at Forbes' Quarry—the first adult Neanderthal skull ever found, proposed as Homo calpicus by Hugh Falconer in 1864); classified as Homo neanderthalensis. Older summaries list an age of 30–50 ka (often overlapping with nearby late Neanderthal occupation in Gorham's Cave), whereas ancient DNA places Gibraltar 1 closer to earlier European Neanderthals (~100–120 ka)."
+  },
+  {
+    "Id": 66,
+    "Name": "El Castillo Cave",
+    "Location": "Spain",
+    "Latitude": 43.292,
+    "Longitude": -3.966,
+    "Age": "About 37-41 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRpSX8oUlfGUM8y0Ys0zD1sKMdJYkWoWXrWPHyKy39w5IeT_a22vJHxNSD&s=10",
+    "AlternativeTaxonomy": "Paleolithic cave art site (Cueva de El Castillo, Monte Castillo complex, Puente Viesgo, Cantabria; discovered in 1903 by H. Alcalde del Río), famous for the 'Panel of Hands' featuring red ochre disks and blown hand stencils. U-series dating of overlying calcite crusts (Pike et al., 2012) yielded minimum ages of 40.8 ka for a red disk and 37.3 ka for a hand stencil. Authorship of the earliest motifs is debated between late Homo neanderthalensis and early Homo sapiens (with ongoing methodological debate over U-Th dating assumptions on calcite crusts), while later figurative animal depictions are attributed to Upper Paleolithic H. sapiens."
+  },
+  {
+    "Id": 67,
+    "Name": "Le Moustier",
+    "Location": "France",
+    "Latitude": 44.994,
+    "Longitude": 1.060,
+    "Age": "About 40-45 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Le_Moustier_1_before_being_bombed.jpg/1280px-Le_Moustier_1_before_being_bombed.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Type locality (eponymous site) of the Mousterian lithic industry (lower and upper rock shelters in Peyzac-le-Moustier, Dordogne, first excavated by Édouard Lartet and Henry Christy in 1863). Yielded the Le Moustier 1 adolescent male Neanderthal skeleton (excavated by Otto Hauser in 1908 and originally named Homo mousteriensis hauseri by Hermann Klaatsch in 1909) and the Le Moustier 2 neonate partial skeleton (excavated by Denis Peyrony in 1914); firmly classified as classic Western European Homo neanderthalensis."
+  },
+  {
+    "Id": 68,
+    "Name": "Grotte du Renne",
+    "Location": "France",
+    "Latitude": 47.592,
+    "Longitude": 3.758,
+    "Age": "About 40-45 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Grotte_du_Renne_ivory.png/500px-Grotte_du_Renne_ivory.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Key Châtelperronian cave site (Arcy-sur-Cure, Yonne, Burgundy; excavated by André Leroi-Gourhan in 1949–1963), famous for rich bone tools, ochre, and personal ornaments (perforated animal teeth, ivory rings) found alongside isolated hominin remains in layers X–VIII. Most diagnostic fossils—including the Arcy juvenile temporal bone, teeth, and bone fragments confirmed via paleoproteomics and ancient mtDNA (Welker et al., 2016)—belong to late Homo neanderthalensis, making it central to debates over Neanderthal symbolic behavior. The site also faces ongoing debates over stratigraphic mixing with overlying Aurignacian levels and the identity of an infant ilium (AR-63) described in 2023 as morphologically closer to Homo sapiens."
+  },
+  {
+    "Id": 69,
+    "Name": "Neanderthal 1 (Feldhofer Cave)",
+    "Location": "Germany",
+    "Latitude": 51.227,
+    "Longitude": 6.951,
+    "Age": "About 40-45 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Neander1.jpg/500px-Neander1.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Type specimen (holotype) of Homo neanderthalensis (formally named by William King in 1864; also historically classified as Homo sapiens neanderthalensis or Homo primigenius). Discovered in August 1856 in the Kleine Feldhofer Grotte limestone cave in the Neander Valley (Neandertal, near Mettmann and Düsseldorf), recognized by Johann Carl Fuhlrott and Hermann Schaaffhausen, and represented by a calotte and 15 postcranial bones. Later re-excavations of the quarry spoil heap (1997–2000) recovered matching fragments of Neanderthal 1 alongside remains of additional individuals; in 1997, Neanderthal 1 also became the first hominin specimen to yield ancient mitochondrial DNA (Krings et al., 1997)."
+  },
+  {
+    "Id": 70,
+    "Name": "La Chapelle-aux-Saints (Bouffia Bonneval)",
+    "Location": "France",
+    "Latitude": 44.987,
+    "Longitude": 1.722,
+    "Age": "About 47-56 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://antropogenez.ru/uploads/pics/lashapel1_01.jpg",
+    "AlternativeTaxonomy": "Site of the La Chapelle-aux-Saints 1 nearly complete skeleton ('Old Man of La Chapelle'), discovered in 1908 in the Bouffia Bonneval limestone cave (Corrèze, southwestern France) by abbés Amédée and Jean Bouyssonie and Louis Bardon. Classified as classic Western European Homo neanderthalensis. Marcellin Boule's influential 1908–1913 reconstruction portrayed him as stooped and brutish—an image overturned in 1957 by William Straus and A. J. E. Cave, who showed the bent posture reflected severe osteoarthritis and anatomical misinterpretations. Widely cited as key evidence for both intentional Neanderthal burial (supported by re-excavations reported by Rendu et al., 2014) and social care, given the individual's advanced age, debilitating arthritis, and extensive antemortem tooth loss."
+  },
+  {
+    "Id": 71,
+    "Name": "Hohle Fels Cave",
+    "Location": "Germany",
+    "Latitude": 48.379,
+    "Longitude": 9.754,
+    "Age": "About 35-42 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/images/portrait/3.8.5-18_carved_ivory_venus_hohle_fels_jddh_p.jpg.webp?itok=2pvsDnRO",
+    "AlternativeTaxonomy": "Early Aurignacian Upper Paleolithic cave site in the Ach Valley of the Swabian Jura (near Schelklingen, Baden-Württemberg; UNESCO World Heritage Site 'Caves and Ice Age Art in the Swabian Jura'), associated with early European Homo sapiens (Cro-Magnons). Site of the Venus of Hohle Fels—a ~6 cm mammoth-ivory figurine recovered in September 2008 as six fragments from basal Aurignacian archaeological horizon Vb / feature 10 by Nicholas J. Conard's University of Tübingen team (Nature 459, 2009), widely considered the oldest undisputed depiction of a human figure (with a perforated ring in place of a head, likely worn as an amulet). Also yielded a five-hole griffon vulture bone flute and two ivory fragments reported in 2015 from a second female figurine."
+  },
+  {
+    "Id": 72,
+    "Name": "Hohlenstein-Stadel",
+    "Location": "Germany",
+    "Latitude": 48.549,
+    "Longitude": 10.172,
+    "Age": "About 35-41 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_antropedia/23_01.jpg",
+    "AlternativeTaxonomy": "Early Aurignacian Upper Paleolithic cave site in the Lone Valley (Lonetal) of the Swabian Jura (near Asselfingen, Baden-Württemberg; part of the UNESCO World Heritage Site 'Caves and Ice Age Art in the Swabian Jura'), associated with early European Homo sapiens (Cro-Magnons). Site of the Lion-man (Löwenmensch)—a ~31.1 cm mammoth-ivory sculpture depicting a standing human figure with the head of a cave lion (Panthera spelaea), excavated in fragments in August 1939 by Robert Wetzel, first recognized by Joachim Hahn in 1969, and later restored with newly recovered fragments (2009–2013 re-excavations). Widely regarded as the oldest known therianthropic (animal-human) figurine and a landmark of early symbolic thought and myth-making. Note: an older Mousterian layer in the same cave also yielded a Neanderthal femur (1937) whose mtDNA (Posth et al., 2017) revealed deep divergence among European Neanderthals."
+  },
+  {
+    "Id": 73,
+    "Name": "Grotta del Cavallo",
+    "Location": "Italy",
+    "Latitude": 40.155,
+    "Longitude": 17.960,
+    "Age": "About 43-45 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://static.archaeologie-online.de/fileadmin/_processed_/a/9/csm_grotta_del_cavallo_artefakte_7dda4b0c0e.jpg",
+    "AlternativeTaxonomy": "Type locality (eponymous site) of the Uluzzian technocomplex (Bay of Uluzzo, Salento peninsula, Apulia; excavated from the early 1960s by Arturo Palma di Cesnola). Two deciduous human molars (Cavallo B and Cavallo C) recovered from Uluzzian layer E in 1964 were originally attributed to Homo neanderthalensis, but micro-CT and geometric morphometric analyses (Benazzi et al., 2011) reassigned them to anatomically modern Homo sapiens. Alongside perforated marine shell beads and bone tools, the Uluzzian deposits underlie the Campanian Ignimbrite volcanic ash layer (~39–40 ka) and sit above older Middle Paleolithic Mousterian levels. Although debates have persisted regarding stratigraphic disturbance and the attribution of the Uluzzian teeth, Grotta del Cavallo remains one of the earliest widely recognized Homo sapiens sites in Europe."
+  },
+  {
+    "Id": 74,
+    "Name": "Divje Babe I Cave",
+    "Location": "Slovenia",
+    "Latitude": 46.113,
+    "Longitude": 13.921,
+    "Age": "About 43-60 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://slovenia.si/assets/ART-CULTURAL-HERITAGE/Piscal/naslovna_Piscal-001__FillWzEyMDAsNjMwXQ.jpg",
+    "AlternativeTaxonomy": "Middle Paleolithic Mousterian cave site overlooking the Idrijca River valley (Šebrelje plateau, near Cerkno, western Slovenia), attributed to Homo neanderthalensis. Famous for the controversial Divje Babe 'flute'—a juvenile cave bear (Ursus spelaeus) femur fragment with two complete circular perforations and partial notches at the broken ends, excavated by Ivan Turk in 1995 (no hominin skeletal remains were found directly alongside it). Proponents (including Ivan Turk, Bob Fink, and later CT-based studies) interpret it as a deliberately carved Neanderthal musical instrument, whereas many taphonomists and paleoanthropologists (including Francesco d'Errico et al., 1998; Philip Chase and April Nowell, 1998; and Cajus Diedrich, 2015) argue the holes lack definitive stone-tool marks and are more parsimoniously explained as tooth punctures from scavenging carnivores, particularly spotted/cave hyenas."
+  },
+  {
+    "Id": 75,
+    "Name": "Vindija Cave",
+    "Location": "Croatia",
+    "Latitude": 46.299,
+    "Longitude": 16.070,
+    "Age": "About 40-52 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://cdn.britannica.com/99/79499-050-BF0ABF1F/Fossil-Neanderthal-Israel-Kebara.jpg",
+    "AlternativeTaxonomy": "Key late Homo neanderthalensis cave site in Hrvatsko Zagorje (near Donja Voća, Varaždin County; excavated extensively by Mirko Malez in 1974–1986), yielding fragmentary Neanderthal remains from layers G3 and G1 with somewhat gracile features (e.g., reduced brow ridges) compared to classic Western European forms. Landmark site for paleogenomics: G3 fossils (Vi-33.16, Vi-33.25, Vi-33.26) provided the core of the first draft Neanderthal genome (Green et al., 2010), and Vindija 33.19 yielded a high-coverage reference genome (Prüfer et al., 2017) showing close affinity to the Neanderthal population that interbred with early non-African Homo sapiens. Earlier radiocarbon dates (~28–33 ka BP) and bone points in layer G1 sparked debates over late survival and contact with Aurignacian populations, but hydroxyproline radiocarbon redating (Devièse et al., 2017) pushed the G1 Neanderthals back past 40,000 cal BP."
+  },
+  {
+    "Id": 76,
+    "Name": "Ksar Akil",
+    "Location": "Lebanon",
+    "Latitude": 33.916,
+    "Longitude": 35.602,
+    "Age": "About 40-46 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://www.sapiens.org/app/uploads/2024/04/02e_Skull-reduced.jpg",
+    "AlternativeTaxonomy": "Key Levantine Paleolithic rockshelter (~23 m stratigraphic sequence in Wadi Antelias near Beirut, excavated by Joseph G. Doherty and J. Franklin Ewing in 1937–1938 and 1947–1948, and later by Jacques Tixier in 1969–1975) spanning the Middle Paleolithic, Initial Upper Paleolithic (IUP), and Early Upper Paleolithic (Ahmarian). Yielded two early anatomically modern Homo sapiens fossils: Ksar Akil 1 ('Egbert', a ~7–9-year-old child cranium and partial skeleton from Ahmarian layer XVII, now known primarily from casts) and Ksar Akil 2 ('Ethelruda', a partial maxilla from IUP layer XXV whose exact morphology sparked early debate regarding possible archaic/Neanderthal affinities). Radiocarbon chronologies on marine shells diverge between younger estimates (~39–42 ka cal BP, Douka et al., 2013) and older models based on food-shell screening (~43 ka for Egbert and ~46 ka for Ethelruda, Bosch et al., 2015). Abundant perforated shell beads document early Upper Paleolithic symbolic behavior along the Levantine dispersal corridor."
+  },
+  {
+    "Id": 77,
+    "Name": "Kostenki 14 (Markina Gora)",
+    "Location": "Russia",
+    "Latitude": 51.393,
+    "Longitude": 39.036,
+    "Age": "About 36-39 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://antropogenez.ru/uploads/tx_antropedia/k14-0.jpg",
+    "AlternativeTaxonomy": "Early Upper Paleolithic anatomically modern Homo sapiens burial from Layer III of the Kostenki 14 (Markina Gora) open-air site within the Kostyonki–Borshchyovo complex on the right bank of the Don River (Voronezh Oblast; excavated in 1954 by A. N. Rogachev). Buried crouched in an oval pit covered with red ochre; originally described morphologically by Georgy Debets (1955) as having equatorial/Negroid traits (famously reconstructed by M. M. Gerasimov). Ancient genome sequencing (Seguin-Orlando et al., 2014; Y-DNA C1b* [F1370], mtDNA U2) instead established close West Eurasian affinities with European Mesolithic hunter-gatherers, the Mal'ta boy, and a basal Eurasian lineage (rather than East Asians), along with longer tracts of Neanderthal admixture dated to roughly 54 ka BP. Broader Kostyonki–Borshchyovo sites also preserve older Upper Paleolithic layers beneath the ~39–40 ka Campanian Ignimbrite ash horizon (ca. 41–45 ka cal BP)."
+  },
+  {
+    "Id": 78,
+    "Name": "Tolbaga",
+    "Location": "Russia",
+    "Latitude": 51.23,
+    "Longitude": 109.32,
+    "Age": "About 35-40 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Tolbaga%2C_sculpted_head_of_a_bear.jpg/960px-Tolbaga%2C_sculpted_head_of_a_bear.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "AlternativeTaxonomy": "Multilayered Early/Initial Upper Paleolithic open-air site in the Khilok River valley, Transbaikalia (Zabaykalsky Krai, near Tolbaga village; excavated from 1971 by Mikhail V. Konstantinov) and type site of the Tolbaga culture. No hominin skeletal remains have been recovered; the site is attributed to early Homo sapiens based on its blade-based lithic industry, bone tools (awls, points), remains of stone-lined dwellings and hearths, and diverse Pleistocene fauna (including woolly rhinoceros, horse, argali, and bison). Renowned for the 'Tolbaga bear'—a woolly rhinoceros (Coelodonta antiquitatis) second cervical vertebra (axis) interpreted as a carved bear head and often cited among the earliest portable art objects in Siberia, though the degree of intentional modification versus natural bone morphology remains debated."
+  },
+  {
+    "Id": 79,
+    "Name": "Tianyuan Cave (Tianyuan 1)",
+    "Location": "China",
+    "Latitude": 39.66,
+    "Longitude": 115.87,
+    "Age": "About 38-42 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://mediasvc.eurekalert.org/Api/v1/Multimedia/b91e73bb-dd25-46bb-96ce-b6497b9323ae/Rendition/low-res/Content/Public",
+    "AlternativeTaxonomy": "Early Upper Paleolithic anatomically modern Homo sapiens partial skeleton (Tianyuan 1; 34 skeletal elements including mandible, teeth, and postcrania, lacking a cranium), discovered in 2001 and excavated in 2003 at Tianyuan Cave near Zhoukoudian (Fangshan District, Beijing) by IVPP researchers. Classified as H. sapiens; Shang et al. (2007) noted a modest suite of archaic/non-modern dental and postcranial traits, sparking early discussion of assimilation with local archaic populations. Ancient DNA (Fu et al., 2013, mtDNA haplogroup B; Yang et al., 2017, nuclear genome) placed Tianyuan 1 squarely within an early East Asian lineage closely related to present-day East Asians and Native Americans (and already diverged from ancient Europeans), while revealing unexpected affinity with the ~35 ka GoyetQ116-1 individual from Belgium and subtle excess allele-sharing with some Amazonian/South American Indigenous groups. Stable isotope analysis (Hu et al., 2009) indicated substantial freshwater fish consumption, and pedal phalanx biomechanics (Trinkaus & Shang, 2008) were interpreted as evidence for habitual footwear use."
+  },
+  {
+    "Id": 80,
+    "Name": "Niah Cave (Deep Skull)",
+    "Location": "Malaysia",
+    "Latitude": 3.81,
+    "Longitude": 113.78,
+    "Age": "About 35-45 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://humanorigins.si.edu/sites/default/files/styles/full_width/public/images/landscape/erectus_niah_cave_skull_jddh_s_l_0.jpg.webp?itok=qAn7jrSG",
+    "AlternativeTaxonomy": "Early anatomically modern Homo sapiens cranium ('Deep Skull'—fragmentary braincase, base, and partial face/maxilla without mandible), discovered in February 1958 by Barbara Harrisson during Sarawak Museum excavations led by Tom Harrisson in the West Mouth (Hell Trench) of the Great Cave of Niah (Sarawak, Borneo). Originally dated to ~40 ka from nearby charcoal; subsequent project redating (Barker et al., 2007) placed the skull broadly within ~35–45 ka (with a direct uranium-series estimate near ~35 ka and associated charcoal layers around ~37–45 ka cal BP, commonly summarized as ~37–40 ka), while broader human occupation of the cave extends back to ~45–50 ka alongside early evidence of tropical rainforest foraging and processing of toxic plants. Originally described by Don Brothwell (1960) as a late adolescent showing proposed Australo-Melanesian/Tasmanian affinities, the specimen was later reinterpreted by Curnoe et al. (2016) as a middle-aged to older adult female morphologically closer to Indigenous Bornean/Southeast Asian populations, complicating simple two-wave replacement models."
+  },
+  {
+    "Id": 81,
+    "Name": "Maros Caves (Maros-Pangkep Karst)",
+    "Location": "Indonesia",
+    "Latitude": -4.98,
+    "Longitude": 119.67,
+    "Age": "About 35-51 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://cdnph.upi.com/svc/sv/i/6241412796723/2014/1/14128013319433/Scientists-locate-worlds-oldest-rock-art.jpg",
+    "AlternativeTaxonomy": "Limestone cave art complex in the Maros-Pangkep karst of South Sulawesi (including Leang Timpuseng, Leang Bulu' Sipong 4, Leang Tedongnge, and Leang Karampuang), featuring some of the world's oldest known figurative and narrative rock art alongside hand stencils. Uranium-series dating of overlying calcite coralloids established minimum ages of at least 35.4 ka (babirusa) and 39.9 ka (hand stencil) at Leang Timpuseng (Aubert et al., 2014), 43.9 ka for a hunting scene with therianthropes at Leang Bulu' Sipong 4 (Aubert et al., 2019; later pushed older via laser-ablation U-series redating), 45.5 ka for a Sulawesi warty pig at Leang Tedongnge (Brumm et al., 2021), and 51.2 ka for a narrative scene of human-like figures and a pig at Leang Karampuang (Oktaviana et al., 2024). No hominin skeletal remains are directly linked to the dated panels, so attribution to early Homo sapiens relies on the complexity of the symbolic/narrative imagery and timing along the Wallacean dispersal corridor toward Sahul, though methodological debates over U-series minimum-age assumptions on calcite crusts—and occasional speculative suggestions of archaic hominin authorship—have been raised."
+  },
+  {
+    "Id": 82,
+    "Name": "Lake Mungo (Mungo Man / LM3)",
+    "Location": "Australia",
+    "Latitude": -33.75,
+    "Longitude": 143.13,
+    "Age": "About 40-42 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://archaeology.org/wp-content/uploads/images/News/1402/Mungo_Man_Australia.jpg",
+    "AlternativeTaxonomy": "Early anatomically modern Homo sapiens burial (Lake Mungo 3, LM3) discovered in February 1974 by geologist Jim Bowler eroding from the lunette sand dune of Lake Mungo in the Willandra Lakes Region (New South Wales). An older adult male (~50 years old, with severe right-elbow arthritis) buried supine with hands clasped over the pelvis and covered in imported red ochre—one of the world's oldest known ochre burials. The same dune complex yielded Mungo Lady (LM1, discovered in 1968), the oldest known cremation. While Thorne et al. (1999) controversially proposed an age of ~62 ka, OSL dating of burial sediments (Bowler et al., 2003) firmly placed both LM3 and LM1 at ~40–42 ka (with stone artifacts in deeper layers extending toward ~46–50 ka). LM3's relatively gracile morphology fueled classic debates over 'gracile vs. robust' Australian Pleistocene populations (e.g., Kow Swamp) and dual-wave versus single-population models. An earlier report of divergent ancient mtDNA (Adcock et al., 2001) supporting multiregionalism was later challenged by contamination critiques and re-sequencing (Heupink et al., 2016), which recovered only contaminating modern sequences from LM3. The remains were formally repatriated to Traditional Owners in 2017."
+  },
+  {
+    "Id": 83,
+    "Name": "Zafarraya Cave (Boquete de Zafarraya)",
+    "Location": "Spain",
+    "Latitude": 36.95,
+    "Longitude": -4.13,
+    "Age": "About 45-55 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmGd2X7GsvRqrsOV5Y748a868Ib6nIrWBzklp0YMP2Gfw5o1MExITKNB0&s=10",
+    "AlternativeTaxonomy": "Mousterian karst cave site high in the Sierra near the Boquete de Zafarraya pass (municipality of Alcaucín, Málaga Province, Andalusia, southern Spain; excavated by Cecilio Barroso Ruiz and collaborators from the early 1980s). Classified as classic late Homo neanderthalensis, represented chiefly by a remarkably robust adult mandible recovered in 1983 (Zafarraya 2), a femur fragment, and additional fragmentary postcranial and dental remains. Earlier radiocarbon and U-series determinations (Hublin et al., 1995) placed the occupation at ~27–33 ka BP, making Zafarraya a cornerstone of the 'Ebro Frontier' hypothesis of southern Iberia as a late Neanderthal refugium. However, ultrafiltered collagen radiocarbon redating (Wood et al., 2013) revealed severe contamination in the older dates, pushing the Mousterian levels past ~46 ka cal BP and undermining claims of ultra-late survival. Cut marks, burning, and fragmentation on some hominin bones have also sparked debated interpretations of cannibalism or mortuary defleshing."
+  },
+  {
+    "Id": 84,
+    "Name": "Abri de Cro-Magnon (Cro-Magnon 1)",
+    "Location": "France",
+    "Latitude": 44.94,
+    "Longitude": 1.01,
+    "Age": "About 31-32 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://boneclones.com/images/store-product/product-82-main-original-1415039176.jpg",
+    "AlternativeTaxonomy": "Classic Upper Paleolithic Homo sapiens rockshelter site in Les Eyzies-de-Tayac-Sireuil (Dordogne, Vézère Valley, southwestern France), uncovered in March 1868 during road/railroad construction and excavated by Louis Lartet. Yielded the partial remains of at least five individuals (traditionally four adults and an infant/perinate), led by the iconic middle-aged adult male cranium Cro-Magnon 1 ('Old Man of Cro-Magnon'). Although historically referenced as Homo sapiens fossilis or Homo sapiens cro-magnonensis, it represents anatomically modern Homo sapiens (not a separate species) and lent the informal name 'Cro-Magnon' to early European modern humans. Long attributed to the Aurignacian, the burial assemblage (including ~300 perforated marine shells and ochre) was re-evaluated via shell radiocarbon dating (Henry-Gambier, 2002) to ~27.7 ka uncalibrated BP (~31–32 ka cal BP), reassigning the burial to the Early Gravettian (while earlier Aurignacian levels exist elsewhere in the shelter). Famous osteolytic lesions on Cro-Magnon 1's frontal bone and face have sparked numerous diagnoses over a century—including fungal infection, histiocytosis, and fibrous dysplasia—with Charlier et al. (2018) proposing neurofibromatosis type 1 (NF1)."
+  },
+  {
+    "Id": 85,
+    "Name": "Arcy-sur-Cure (Grande Grotte)",
+    "Location": "France",
+    "Latitude": 47.59,
+    "Longitude": 3.76,
+    "Age": "About 31-33 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://www.burgundy-tourism.com/uploads/external/ecfb2069c7fa62b31e859ea033ca0113-2022-Grottes-Photos-GreatCave-14-1600x0.jpg",
+    "AlternativeTaxonomy": "Upper Paleolithic limestone cave art site in the Cure River valley (Yonne, Burgundy, France), part of the broader Arcy-sur-Cure cave complex. Paleolithic paintings inside the Grande Grotte—preserved beneath layers of soot and calcite—were first recognized in 1990 by Pierre Guilloré and systematically studied by Dominique Baffier and Michel Girard. Over a hundred painted figures and motifs (chiefly in red ochre and charcoal) depict mammoths, woolly rhinoceroses, ibex, deer, horses, bears, and hand stencils/prints. Because iron-oxide red pigment cannot be radiocarbon-dated directly, age estimates rely primarily on charcoal from associated cave-floor layers/hearths (~28 ka uncalibrated BP, or roughly ~31–33 ka cal BP; Early Gravettian, commonly listed as one of the oldest major painted caves in France alongside Chauvet and Cosquer, though some motifs may represent later phases). Attributed to early European Homo sapiens. Note: the neighboring Grotte du Renne within the same cliff complex (excavated by André Leroi-Gourhan in 1949–1963) is a separate, major Châtelperronian site yielding Homo neanderthalensis remains, bone tools, and perforated ornaments—a centerpiece of debates over Neanderthal symbolic behavior and possible stratigraphic mixing."
+  },
+  {
+    "Id": 86,
+    "Name": "Saint-Césaire (La Roche à Pierrot)",
+    "Location": "France",
+    "Latitude": 45.75,
+    "Longitude": -0.51,
+    "Age": "About 40-42 thousand ya.",
+    "SpeciesId": 5,
+    "ImageUrl": "https://www.donsmaps.com/images31/img_7411stcesairepierrette1.jpg",
+    "AlternativeTaxonomy": "Collapsed rockshelter site (La Roche à Pierrot) in Charente-Maritime, southwestern France, excavated by François Lévêque from 1976. In July 1979 it yielded Saint-Césaire 1 (nicknamed 'Pierrette'), a partial skeleton of a young adult Homo neanderthalensis recovered from level EJOP sup alongside Châtelperronian backed-blade stone tools—a landmark discovery that challenged the assumption that only early modern humans made the Châtelperronian transitional industry (mirroring debates around Grotte du Renne at Arcy-sur-Cure). Originally dated by thermoluminescence on burnt flints (Mercier et al., 1991) to ~36.3 ± 2.7 ka BP, the horizon was later placed around ~40–42 ka cal BP via ultrafiltered radiocarbon redating (Hublin et al., 2012). However, a spatial and technological reassessment of level EJOP sup (Gravina et al., 2018) documented extensive admixture with Denticulate Mousterian artifacts, reopening debate over whether Saint-Césaire 1 truly belonged to the Châtelperronian or to an underlying Mousterian occupation. CT-based reconstruction (Zollikofer et al., 2002) also revealed a healed sharp-force fracture on the left side of the cranial vault, interpreted as non-lethal interpersonal trauma survived with social care."
+  },
+  {
+    "Id": 87,
+    "Name": "Paviland Cave (Red Lady of Paviland)",
+    "Location": "United Kingdom",
+    "Latitude": 51.55,
+    "Longitude": -4.26,
+    "Age": "About 33-34 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://gizmodo.com/app/uploads/2026/12/Thuringia-tlda-bronze-age-burial-man-1280x853.jpg",
+    "AlternativeTaxonomy": "Early Upper Paleolithic Homo sapiens ceremonial burial ('Paviland 1' or the 'Red Lady of Paviland') from Goat's Hole Cave on the southern cliffs of the Gower Peninsula (Swansea, Wales). Excavated in January 1823 by William Buckland—widely recognized as the oldest formally recorded prehistoric human burial discovery (predating the 1856 Neanderthal discovery). Buckland misidentified the ochre-stained, headless partial skeleton as a Roman-era woman, influenced by accompanying mammoth-ivory rods, ivory ring fragments, and perforated marine shells as well as his skepticism of antediluvian human antiquity; anatomical study later established it belonged to a young adult male (~20–25 years old). Originally placed near ~18 ka and later ~26 ka uncalibrated BP, ultrafiltered collagen AMS radiocarbon redating (Jacobi & Higham, 2008) pushed the burial to ~29 ka uncalibrated BP (~33–34 ka cal BP), assigning it to the Early Gravettian (with older Aurignacian artifacts also present in the cave). Stable isotope analysis (Richards et al., 2000) indicated a notable marine protein component (~15–20%) despite the Pleistocene coastline lying far from the cave, pointing to high seasonal mobility. A mammoth skull found nearby in the cave is often linked to the burial, though its exact ritual contemporaneity remains cautious."
+  },
+  {
+    "Id": 88,
+    "Name": "Chauvet Cave (Grotte Chauvet-Pont-d'Arc)",
+    "Location": "France",
+    "Latitude": 44.39,
+    "Longitude": 4.41,
+    "Age": "About 28-37 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://cdn.sanity.io/images/cxgd3urn/production/7f3a077cd3d07c9fcf64f6053025a86385492d7a-1417x946.jpg?w=1200&h=801&q=85&fit=crop&auto=format",
+    "AlternativeTaxonomy": "UNESCO World Heritage Upper Paleolithic limestone cave in the Ardèche Gorges near Vallon-Pont-d'Arc (southeastern France), discovered on December 18, 1994, by speleologists Jean-Marie Chauvet, Éliette Brunel, and Christian Hillaire. Holds hundreds of painted and engraved motifs (over 400 animal depictions), renowned for an unusually high proportion of predators and dangerous megafauna—cave lions, woolly rhinoceroses, cave bears, cave hyenas, and panthers—alongside horses, mammoths, bison, aurochs, megaloceros, ibex, an owl, and hand prints/stencils, executed with advanced techniques including charcoal shading (estompe), wall scraping, and overlapping contours conveying motion. No hominin skeletal remains were found inside; attribution to early Homo sapiens rests on the cultural context, torch wipes, and preserved child footprints. Early critics (notably Paul Bahn and Christian Züchner) questioned the Aurignacian dates on stylistic grounds, arguing the art looked closer to Gravettian or Magdalenian styles and could have been drawn with older cave-floor charcoal. Comprehensive Bayesian multi-proxy dating (Quiles et al., 2016; radiocarbon, U-series, and cosmogenic Cl-36 dating of rockfalls) confirmed two main human occupation phases—an Aurignacian phase (~37–33.5 ka cal BP) encompassing the bulk of the iconic drawings and a Gravettian phase (~31–28 ka cal BP) associated with torch marks and the child's footprints—before progressive cliff collapses sealed the entrance well prior to the Magdalenian."
+  },
+  {
+    "Id": 85,
+    "Name": "Arcy-sur-Cure (Grande Grotte)",
+    "Location": "France",
+    "Latitude": 47.59,
+    "Longitude": 3.76,
+    "Age": "About 31-33 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://www.burgundy-tourism.com/uploads/external/ecfb2069c7fa62b31e859ea033ca0113-2022-Grottes-Photos-GreatCave-14-1600x0.jpg",
+    "AlternativeTaxonomy": "Upper Paleolithic limestone cave art site in the Cure River valley (Yonne, Burgundy, France), part of the broader Arcy-sur-Cure cave complex. Paleolithic paintings inside the Grande Grotte—preserved beneath layers of soot and calcite—were first recognized in 1990 by Pierre Guilloré and systematically studied by Dominique Baffier and Michel Girard. Over a hundred painted figures and motifs (chiefly in red ochre and charcoal) depict mammoths, woolly rhinoceroses, ibex, deer, horses, bears, and hand stencils/prints. Because iron-oxide red pigment cannot be radiocarbon-dated directly, age estimates rely primarily on charcoal from associated cave-floor layers/hearths (~28 ka uncalibrated BP, or roughly ~31–33 ka cal BP; Early Gravettian, commonly listed as one of the oldest major painted caves in France alongside Chauvet and Cosquer, though some motifs may represent later phases). Attributed to early European Homo sapiens. Note: the neighboring Grotte du Renne within the same cliff complex (excavated by André Leroi-Gourhan in 1949–1963) is a separate, major Châtelperronian site yielding Homo neanderthalensis remains, bone tools, and perforated ornaments—a centerpiece of debates over Neanderthal symbolic behavior and possible stratigraphic mixing."
+  },
+  {
+    "Id": 89,
+    "Name": "Willendorf II (Venus of Willendorf)",
+    "Location": "Austria",
+    "Latitude": 48.32,
+    "Longitude": 15.40,
+    "Age": "About 29-30 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Wien_NHM_Venus_von_Willendorf.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "AlternativeTaxonomy": "Iconic Upper Paleolithic Gravettian loess open-air site on the left bank of the Danube in the Wachau Valley (Willendorf, Lower Austria), excavated in 1908 by Josef Szombathy, Hugo Obermaier, and Josef Bayer during railway construction. Layer 9 yielded the famous 11.1 cm tall 'Venus of Willendorf' figurine (discovered August 7, 1908), carved from non-local oolitic limestone and originally tinted with red ochre. Attributed to Upper Paleolithic Homo sapiens based on its Gravettian archaeological context (with older Aurignacian layers in the broader Willendorf II sequence extending back to ~43.5 ka cal BP, Nigst et al., 2014). High-resolution micro-CT analysis (Weber et al., 2022) found no local match for the limestone; the closest geological analogue came from northern Italy (near Lake Garda), suggesting long-distance transport across the Alps, with eastern Ukraine noted as a second, more distant structural possibility. Interpretations remain debated—ranging from fertility symbolism, ritual amulets, and glacial survival ideals of body mass to female self-portraiture (viewing the body from above) or markers of shared identity across mobile Gravettian networks."
+  },
+  {
+    "Id": 90,
+    "Name": "Vogelherd Cave (Vogelherdhöhle)",
+    "Location": "Germany",
+    "Latitude": 48.56,
+    "Longitude": 10.19,
+    "Age": "About 35-40 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC_U49Zy1PxCbeeFemNo_WFHXofePZH_L0pPoo9pMCqtk-lK2QyZXK99OX&s=10",
+    "AlternativeTaxonomy": "UNESCO World Heritage karst cave in the Lone Valley (Lonetal), Swabian Jura (near Stetten ob Lontal, Baden-Württemberg, southern Germany), excavated originally by Gustav Riek (University of Tübingen) in 1931 and re-excavated from Riek's spoil heaps by Nicholas Conard's team starting in 2005. One of the cornerstone sites of the Swabian Aurignacian (Archaeological Horizons IV–V, roughly 35–40 ka cal BP), attributed to early European Homo sapiens and renowned for roughly a dozen classic ivory animal figurines (including a horse, cave lion, mammoths, bison, and panther) plus additional fragments—most famously the nearly complete ~3.7 cm woolly mammoth recovered in 2006—and fragments of Paleolithic flutes. The cave also preserves underlying Middle Paleolithic (Mousterian) layers linked to Neanderthals, as well as later Gravettian, Magdalenian, and Neolithic occupation. Crucially, human skeletal remains found by Riek (including the Stetten 1 cranium) were hailed for over 70 years as among the oldest Homo sapiens fossils in Europe (~32 ka); direct AMS radiocarbon dating by Conard, Grootes, and Smith (2004, Nature) overturned this view, proving all tested Vogelherd human individuals (Stetten 1–4) were intrusive Neolithic burials dating to roughly 4–5 ka uncalibrated BP (around 5,000 years ago)."
+  },
+  {
+    "Id": 91,
+    "Name": "Peștera cu Oase (Oase 1 & 2)",
+    "Location": "Romania",
+    "Latitude": 45.02,
+    "Longitude": 21.83,
+    "Age": "About 37-42 thousand ya.",
+    "SpeciesId": 6,
+    "ImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlqIUmb1TPGoTe08V1GMz5elc6V5nz_JjREm1Rt7C6sQ&s=10",
+    "AlternativeTaxonomy": "Early Upper Paleolithic karst cave system ('Cave with Bones') near Anina in southwestern Romania (Caraș-Severin County, Banat region), discovered by speleologists Ștefan Milota, Adrian Bîlgăr, and Laurențiu Sarcină in February 2002. Human fossils were recovered in a deep chamber alongside abundant cave bear (Ursus spelaeus) bones, with no stone tools, hearths, or clear burial context. Principal finds include Oase 1 (an adult mandible discovered in 2002, Trinkaus et al., 2003; ~34.2–35.2 ka uncalibrated BP, calibrated to ~37–42 ka cal BP) and Oase 2 (a partial adolescent cranium recovered in 2003–2005, Rougier et al., 2007). Attributed to early European Homo sapiens, both display a striking mosaic of modern and archaic/Neanderthal-like anatomy—such as very broad mandibular rami, bridging of the mandibular foramen, and unusually large molars increasing in size toward the back of the jaw in Oase 1, plus heavy facial proportions and oversized upper molars in Oase 2. Ancient DNA from Oase 1 (Fu et al., 2015, Nature) delivered direct genomic proof of recent interbreeding in Europe: roughly 6–9% Neanderthal ancestry inherited from a Neanderthal ancestor just 4 to 6 generations earlier. However, Oase 1 shows little or no detectable contribution to later European populations, pointing to an early pioneer lineage that ultimately died out. Long cited as the oldest directly dated H. sapiens in Europe, Oase has since been surpassed in antiquity by sites such as Bacho Kiro in Bulgaria."
+  }
 
 ]
